@@ -1,0 +1,29 @@
+name: Performance
+description: "Something is too slow or too heavy"
+labels: ["type:perf"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario
+      description: "What is slow, with which data and load?"
+    validations:
+      required: true
+  - type: textarea
+    id: measure
+    attributes:
+      label: Current measurement
+      description: "Numbers, and how you got them."
+    validations:
+      required: true
+  - type: input
+    id: goal
+    attributes:
+      label: Target
+      description: "For example: p95 under 200 ms."
+    validations:
+      required: true
+  - type: textarea
+    id: ideas
+    attributes:
+      label: Leads

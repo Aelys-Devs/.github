@@ -1,0 +1,31 @@
+name: Epic
+description: "A large goal split into several issues"
+labels: ["type:epic"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Why it matters
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Issues
+      placeholder: "- [ ] #..."
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+  - type: input
+    id: target
+    attributes:
+      label: Target date

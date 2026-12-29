@@ -1,0 +1,36 @@
+name: Communication
+description: "A post or announcement about a project"
+labels: ["comms"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - "LinkedIn"
+        - "Instagram"
+        - "Both"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Key message
+    validations:
+      required: true
+  - type: textarea
+    id: assets
+    attributes:
+      label: Visuals and links
+  - type: input
+    id: date
+    attributes:
+      label: Publication date
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Review
+      options:
+        - label: "Read by one other member"
+        - label: "Names and faces published with agreement"
