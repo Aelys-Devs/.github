@@ -26,6 +26,11 @@ for example `feat(auth): add token refresh (#12)`.
 - Merge with "Squash and merge".
 - Critique the work, not the person.
 
+### Private repositories
+
+Project repositories stay private until their release. Until then, `main` is not technically
+protected: never push to it directly, and merge only after one approval.
+
 ## Code
 
 - Everything in a repository is written in English: code, comments, commits, issues, docs.
