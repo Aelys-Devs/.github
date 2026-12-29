@@ -1,3 +1,5 @@
+<!-- Base branch: develop. Only releases target main. -->
+
 ## What
 
 Closes #

@@ -1,0 +1,39 @@
+name: Security hardening
+description: "Planned security work (never report an exploitable flaw here)"
+labels: ["type:security"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Found an exploitable flaw or a leaked secret? Do not open an issue.** Tell a founder privately and revoke the secret."
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk
+      description: "What are we protecting against?"
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Risk level
+      options:
+        - "Critical"
+        - "High"
+        - "Medium"
+        - "Low"
+    validations:
+      required: true
+  - type: textarea
+    id: measure
+    attributes:
+      label: Proposed measure
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: "How we know it is done."
+      placeholder: "- [ ] ..."
+    validations:
+      required: true

@@ -1,0 +1,39 @@
+name: Refactor
+description: "Improve code without changing behaviour"
+labels: ["type:refactor"]
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: Current state
+      description: "What hurts today? Point to the files."
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: Target state
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks
+      description: "What could break?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: "Behaviour stays the same"
+        - label: "Tests cover the code before it is changed"
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: "How we know it is done."
+      placeholder: "- [ ] ..."
+    validations:
+      required: true

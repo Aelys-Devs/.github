@@ -1,0 +1,33 @@
+name: Tests
+description: "Add or fix tests"
+labels: ["type:test"]
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: What to test
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of test
+      options:
+        - "Unit"
+        - "Integration"
+        - "End to end"
+        - "Load"
+        - "Flaky test fix"
+    validations:
+      required: true
+  - type: textarea
+    id: cases
+    attributes:
+      label: Cases to cover
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Data or setup needed
